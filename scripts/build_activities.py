@@ -37,6 +37,8 @@ OTHER = ("More activities", "🌟", False)
 
 # Keyword in the repo name -> card emoji and short line for the card.
 CARD = [
+    ("bauble",   "🎄", "Roll the bauble and talk."),
+    ("lunchplan","🎅", "Plan the Christmas lunch."),
     ("jeopardy", "🏆", "A team quiz game."),
     ("phone",    "📱", "Unlock the phone."),
     ("hunt",     "🧭", "A scavenger hunt."),
